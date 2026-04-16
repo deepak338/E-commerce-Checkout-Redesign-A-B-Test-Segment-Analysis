@@ -1,8 +1,5 @@
 # E-Commerce Checkout Optimization: A/B Testing & Segment Analysis
 
-## 🔗 Project Links
-* **Tableau Interactive Dashboard:** [Insert Your Tableau Public Link Here]
-* **GitHub Repository:** [Link to this Repo]
 
 ## 📌 Executive Summary
 **Objective:** Evaluate the performance of a newly redesigned checkout page (Variant B) against the existing page (Variant A) to determine its impact on the overall conversion rate.
